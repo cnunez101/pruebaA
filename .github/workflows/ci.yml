@@ -11,7 +11,8 @@ jobs:
           persist-credentials: false
       - name: Listar archivos del proyecto
         run: ls -la
-
+      - name: Mostrar contenido del README
+        run: cat README.md
       - name: Identificar el runner
         run: |
           hostname
